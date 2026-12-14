@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saurabh Shirke — small, verifiable systems</title>
+<meta name="description" content="Independent engineering for AI systems that have to be verifiable: classifiers you own, document search with citations, drawing to CAD. Fixed-scope pilots.">
+<style>
+  :root{
+    --ink:#10151b; --body:#3a444f; --muted:#69747f; --line:#e3e8ee;
+    --bg:#fbfcfd; --card:#ffffff; --accent:#1f5f8b; --accent-soft:#eef4f9;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--body);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(251,252,253,.92);backdrop-filter:blur(8px);z-index:5}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+  .brand{font-weight:700;color:var(--ink);font-size:16.5px;letter-spacing:-.01em}
+  nav{display:flex;gap:18px;font-size:14px}
+  nav a{color:var(--muted)}
+  nav a:hover{color:var(--ink);text-decoration:none}
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:0}
+  h1{font-size:clamp(29px,5vw,42px);line-height:1.15;letter-spacing:-.025em;color:var(--ink);margin:0 0 18px;font-weight:750}
+  h2{font-size:13px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 22px}
+  h3{font-size:17px;color:var(--ink);margin:0 0 7px;font-weight:650}
+  p{margin:0 0 14px}
+  .lead{font-size:clamp(17px,2.3vw,19px);max-width:62ch}
+  .hero{padding:62px 0 54px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .btn{display:inline-block;padding:11px 18px;border-radius:7px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+  .btn:hover{text-decoration:none;border-color:#c9d3dd}
+  .btn.primary{background:var(--ink);border-color:var(--ink);color:#fff}
+  .btn.primary:hover{background:#000}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+  .card p{margin:0;font-size:15px}
+  .card .tag{display:inline-block;font-size:12px;color:var(--accent);background:var(--accent-soft);border:1px solid #dbe7f1;border-radius:999px;padding:2px 9px;margin-top:12px;font-weight:600}
+  .card a.tag:hover{text-decoration:none;border-color:#b9d0e2}
+
+  .work{display:grid;gap:22px}
+  .item{border-left:2px solid var(--line);padding-left:18px}
+  .item h3{margin-bottom:4px}
+  .item .meta{font-size:13.5px;color:var(--muted);margin-bottom:8px}
+  .item p{margin:0;font-size:15px}
+
+  .principles{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+  .principles li{padding-left:20px;position:relative}
+  .principles li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:1.5px;background:#b0bcc8}
+  .principles strong{color:var(--ink);font-weight:650}
+
+  .contact{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:26px}
+  .small{font-size:14px;color:var(--muted)}
+  footer{padding:34px 0 46px;color:var(--muted);font-size:13.5px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;align-items:center}
+  @media (max-width:560px){nav{display:none}.hero{padding:44px 0 40px}section{padding:44px 0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Saurabh Shirke</div>
+    <nav>
+      <a href="#work">What I do</a>
+      <a href="#how">How I work</a>
+      <a href="#selected">Selected work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="hero">
+    <h1>Small, verifiable systems — for places that can't send their data to a vendor.</h1>
+    <p class="lead">I'm an independent engineer in Mumbai. I build the unglamorous half of AI: classifiers that can be evaluated, document search that cites its sources, and drawing-to-CAD pipelines that keep a human in the loop. Seven years building and running production systems, most recently as software architect for a maritime fleet platform used on 400+ vessels.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:saurabhshirke0055@gmail.com?subject=Working%20together">Start a conversation</a>
+      <a class="btn" href="https://github.com/Kirshe">GitHub</a>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>What I do</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Classifiers you own</h3>
+        <p>Train a small model on a few hundred of your labelled examples, evaluate it honestly, then run it on your own hardware as an ONNX bundle. For the ticket-routing, invoice-approval, damage-photo kind of question that an LLM answers expensively and with your data.</p>
+        <a class="tag" href="https://sortfish.dev">sortfish.dev</a>
+      </div>
+      <div class="card">
+        <h3>Search that shows its work</h3>
+        <p>Retrieval over technical manuals, contracts and disclosures where every answer carries a document and page. Hybrid vector and full-text search, with the parts that failed left visible instead of smoothed over.</p>
+      </div>
+      <div class="card">
+        <h3>Drawing to editable CAD</h3>
+        <p>Turn a 2D drawing or a scan into STEP, STL and editable CadQuery Python — with the ambiguities raised as questions rather than guessed, and geometry validated before anything is accepted.</p>
+        <a class="tag" href="https://github.com/Kirshe/cad-generate">cad-generate</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How I work</h2>
+    <ul class="principles">
+      <li><strong>Fixed scope, in writing, before any work.</strong> A pilot is a small number of deliverables with a date and a price. If I can't scope it, I'll say so rather than sell you an open-ended retainer.</li>
+      <li><strong>Evaluation before claims.</strong> Per-label precision and recall on held-out data, with related examples grouped so the numbers mean something. If the model isn't good enough, that's the finding — delivered early, not buried at the end.</li>
+      <li><strong>You keep the artefact.</strong> Everything I build for you is exportable and runnable without me: Python, ONNX, documented pipelines. Lock-in is a bad business model for someone who might disappear.</li>
+      <li><strong>Honest limits.</strong> I'll tell you which of your problems this approach does not solve. Most do not need a model at all.</li>
+    </ul>
+  </section>
+
+  <section id="selected">
+    <h2>Selected work</h2>
+    <div class="work">
+      <div class="item">
+        <h3><a href="https://sortfish.dev">sortfish</a></h3>
+        <div class="meta">Self-hosted classifier studio · Python, FastAPI, ONNX</div>
+        <p>A studio that turns a few hundred labelled examples into a classifier a business owns: group-aware validation so near-duplicates can't leak across the split, per-label evaluation before a model is served, and complete Python or ONNX export bundles that run on the customer's own hardware.</p>
+      </div>
+      <div class="item">
+        <h3><a href="https://github.com/Kirshe/cad-generate">cad-generate</a></h3>
+        <div class="meta">Drawing to editable CAD · Python, CadQuery, MCP</div>
+        <p>Resumable agent orchestration on a checkpointed graph: a drawing goes in, clarification questions and a human review come out, then validated geometry in STEP, STL, GLB and editable Python. A 50-case evaluation set exists because "it looked right" is not a measurement.</p>
+      </div>
+      <div class="item">
+        <h3>KeePassP2P <span class="small">· source on request</span></h3>
+        <div class="meta">Local-first password manager · Rust, TypeScript, Tauri, Android</div>
+        <p>A Rust core that is the only code holding the master key; the WebView receives a redacted tree and one field at a time, so a <em>RedactedEntry</em> cannot carry a secret at all. Interop-tested against a genuine KeePassXC database.</p>
+      </div>
+      <div class="item">
+        <h3>REIT Lens</h3>
+        <div class="meta">Source-attributed data pipeline · Python, React, TypeScript</div>
+        <p>Six Indian REIT disclosure sources normalised with every figure carrying its own reporting date, units and source page. Conflicting values raise and demand reconciliation rather than silently overwriting.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <h3>Tell me what you're trying to automate</h3>
+      <p>One paragraph is enough: what the task is, roughly how many examples or documents you have, and what has to stay on your infrastructure. I'll reply with an honest read on whether it fits a two-week pilot — including when the answer is "this needs something else".</p>
+      <a class="btn primary" href="mailto:saurabhshirke0055@gmail.com?subject=Working%20together">saurabhshirke0055@gmail.com</a>
+      <p class="small" style="margin-top:14px">Mumbai, India · IST (UTC+5:30) · currently taking one pilot at a time.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Saurabh Shirke · independent engineer · Mumbai</span>
+    <span><a href="https://github.com/Kirshe">GitHub</a> · <a href="https://sortfish.dev">sortfish</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
